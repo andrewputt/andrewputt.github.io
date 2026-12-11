@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Security & privacy: no inline scripts, no third-party requests, no fetch/XHR at all. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; media-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f10" media="(prefers-color-scheme: dark)">
+
+  <title>Andrew Putt — UX/UI &amp; Product Designer</title>
+  <meta name="description" content="Andrew Putt designs clean, accessible, low-friction digital products by combining human factors, cognitive psychology, and frontend engineering. Informatics (HCI) + Psychology, University of Iowa, 2027.">
+  <meta name="author" content="Andrew Putt">
+  <meta property="og:title" content="Andrew Putt — UX/UI &amp; Product Designer">
+  <meta property="og:description" content="Human factors, cognitive psychology, and frontend engineering for low-friction products.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="./assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script src="./assets/js/theme-init.js"></script>
+  <script src="./assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- =========================== HEADER =========================== -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Andrew Putt, back to top">
+        <span class="wordmark-mark" aria-hidden="true">AP</span>
+        <span>Andrew Putt</span>
+      </a>
+
+      <div class="header-actions">
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle color theme">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2 12h2.2M19.8 12H22M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- =========================== HERO =========================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">UX/UI &amp; Product Design · Informatics (HCI) + Psychology · Iowa ’27</p>
+          <h1 class="hero-title" id="hero-title">Interfaces that respect how people <em>actually</em> think.</h1>
+          <p class="hero-bio">I’m Andrew Putt, an Informatics student in the Human-Computer Interaction track with a minor in Psychology at the University of Iowa. I use what I’ve learned about attention, memory, and human factors to design clean, accessible products, and I build them myself in HTML, CSS, JavaScript, React, and Vue.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#work">
+              View case studies
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg>
+            </a>
+            <a class="btn" href="./assets/resume/Andrew-Putt-Resume.pdf" download>
+              Download résumé
+              <span class="visually-hidden">(PDF)</span>
+            </a>
+            <a class="btn btn-ghost" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <aside class="hero-finding" aria-label="Featured research finding">
+          <p class="eyebrow">From my research</p>
+          <div class="stat-row">
+            <p class="stat">93%<small>accuracy, 3 colors</small></p>
+            <p class="stat stat-muted">40%<small>accuracy, 12 colors</small></p>
+          </div>
+          <p>A pilot study I co-ran on color coding in list interfaces found that a little color helps a lot, and too much makes things worse. <a href="#case-color-study" data-open-case="case-color-study">Read the study</a></p>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- =========================== WORK =========================== -->
+    <section id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Selected work · 2024 – present</p>
+          <h2 class="section-title" id="work-title">Case studies</h2>
+          <p class="section-lede">Four projects, from my first interface to a data-heavy dashboard I keep building on my own. Each one opens as a full case study without losing your place.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter case studies by focus area">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">UX Research</button>
+          <button class="filter-btn" type="button" data-filter="ui" aria-pressed="false">UI Design</button>
+          <button class="filter-btn" type="button" data-filter="dataviz" aria-pressed="false">Data Visualization</button>
+          <button class="filter-btn" type="button" data-filter="frontend" aria-pressed="false">Frontend</button>
+        </div>
+        <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+
+        <ul class="case-grid">
+          <!-- Card 1: Color study -->
+          <li data-tags="research ui">
+            <article class="case-card" aria-labelledby="card-color-title">
+              <div class="case-thumb" aria-hidden="true">
+                <div class="thumb-color">
+                  <div><div class="col"><span class="c-mono"></span><span class="c-mono"></span><span class="c-mono"></span><span class="c-mono"></span><span class="c-mono"></span><span class="c-mono"></span></div><p class="lbl">0</p></div>
+                  <div><div class="col"><span class="c-green"></span><span class="c-blue"></span><span class="c-green"></span><span class="c-red"></span><span class="c-blue"></span><span class="c-green"></span></div><p class="lbl">3</p></div>
+                  <div><div class="col"><span class="c-blue"></span><span class="c-green"></span><span class="c-amber"></span><span class="c-amber"></span><span class="c-green"></span><span class="c-violet"></span></div><p class="lbl">7</p></div>
+                  <div><div class="col"><span class="c-blue"></span><span class="c-emerald"></span><span class="c-sky"></span><span class="c-cyan"></span><span class="c-rose"></span><span class="c-fuchsia"></span></div><p class="lbl">12</p></div>
+                </div>
+              </div>
+              <div class="case-body">
+                <p class="case-meta"><span>UX Research</span><span>CS:4500</span></p>
+                <h3 class="case-title" id="card-color-title">Where color coding stops helping</h3>
+                <p class="case-summary">A controlled pilot study on how many category colors a list interface can carry before it costs users accuracy and patience.</p>
+                <ul class="tag-list" aria-label="Methods">
+                  <li class="tag">Experiment design</li><li class="tag">SUS</li><li class="tag">NASA-TLX</li><li class="tag">Prototype build</li>
+                </ul>
+                <button class="case-open" type="button" data-open-case="case-color-study" aria-describedby="card-color-title">
+                  Read case study
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+                </button>
+              </div>
+            </article>
+          </li>
+
+          <!-- Card 2: Dialed -->
+          <li data-tags="ui dataviz frontend">
+            <article class="case-card" aria-labelledby="card-dialed-title">
+              <div class="case-thumb" aria-hidden="true">
+                <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
+                  <rect class="t-surface" x="24" y="22" width="272" height="156" rx="8"/>
+                  <rect class="t-line" x="24" y="46" width="272" height="1"/>
+                  <rect class="t-ink3" x="36" y="31" width="44" height="6" rx="3"/>
+                  <rect class="t-ink3" x="88" y="31" width="34" height="6" rx="3"/>
+                  <rect class="t-ink3" x="130" y="31" width="30" height="6" rx="3"/>
+                  <g class="t-ink3">
+                    <rect x="36" y="60" width="110" height="7" rx="3"/><rect x="36" y="80" width="94" height="7" rx="3"/>
+                    <rect x="36" y="100" width="104" height="7" rx="3"/><rect x="36" y="120" width="86" height="7" rx="3"/>
+                    <rect x="36" y="140" width="98" height="7" rx="3"/><rect x="36" y="160" width="80" height="7" rx="3"/>
+                  </g>
+                  <g class="t-accent">
+                    <rect x="150" y="60" width="26" height="7" rx="3"/><rect x="150" y="80" width="20" height="7" rx="3"/>
+                    <rect x="150" y="100" width="15" height="7" rx="3"/>
+                  </g>
+                  <g class="t-ink3"><rect x="150" y="120" width="10" height="7" rx="3"/><rect x="150" y="140" width="7" height="7" rx="3"/><rect x="150" y="160" width="4" height="7" rx="3"/></g>
+                  <rect class="t-line" x="196" y="56" width="1" height="114"/>
+                  <path class="t-stroke-dim" d="M210 160 L282 64" fill="none" stroke-dasharray="3 4"/>
+                  <path class="t-stroke-accent" d="M210 158 C230 150 244 120 256 100 S276 70 282 66" fill="none"/>
+                  <g class="t-accent"><circle cx="222" cy="150" r="3"/><circle cx="240" cy="127" r="3"/><circle cx="256" cy="101" r="3"/><circle cx="272" cy="78" r="3"/></g>
+                </svg>
+              </div>
+              <div class="case-body">
+                <p class="case-meta"><span>Data Viz · IA</span><span>Class → Solo</span></p>
+                <h3 class="case-title" id="card-dialed-title">Dialed: making probability readable</h3>
+                <p class="case-summary">A forecasting dashboard that turns calibrated model output into plain-English explanations, and says so when the model is weaker than the market.</p>
+                <ul class="tag-list" aria-label="Methods">
+                  <li class="tag">Information architecture</li><li class="tag">Uncertainty UX</li><li class="tag">React</li><li class="tag">Python</li>
+                </ul>
+                <button class="case-open" type="button" data-open-case="case-dialed" aria-describedby="card-dialed-title">
+                  Read case study
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+                </button>
+              </div>
+            </article>
+          </li>
+
+          <!-- Card 3: Recipe finder -->
+          <li data-tags="ui frontend">
+            <article class="case-card" aria-labelledby="card-recipe-title">
+              <div class="case-thumb" aria-hidden="true">
+                <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
+                  <rect class="t-surface" x="24" y="18" width="272" height="164" rx="8"/>
+                  <rect class="t-ink" x="94" y="32" width="132" height="10" rx="5"/>
+                  <rect class="t-bg" x="64" y="52" width="150" height="18" rx="9"/>
+                  <rect class="t-line-fill" x="64" y="52" width="150" height="18" rx="9" fill-opacity="0"/>
+                  <rect class="t-accent" x="220" y="52" width="36" height="18" rx="9"/>
+                  <g>
+                    <rect class="t-ink3" x="40" y="84" width="72" height="54" rx="5"/><rect class="t-ink3" x="124" y="84" width="72" height="54" rx="5"/><rect class="t-ink3" x="208" y="84" width="72" height="54" rx="5"/>
+                    <rect class="t-ink" x="40" y="144" width="56" height="6" rx="3"/><rect class="t-ink" x="124" y="144" width="48" height="6" rx="3"/><rect class="t-ink" x="208" y="144" width="60" height="6" rx="3"/>
+                    <rect class="t-line" x="40" y="158" width="40" height="5" rx="2.5"/><rect class="t-line" x="124" y="158" width="46" height="5" rx="2.5"/><rect class="t-line" x="208" y="158" width="36" height="5" rx="2.5"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="case-body">
+                <p class="case-meta"><span>Frontend · UI</span><span>CS:3910</span></p>
+                <h3 class="case-title" id="card-recipe-title">Recipe Finder: browse by sight</h3>
+                <p class="case-summary">A Vue app that lets people pick dinner by scanning photos instead of reading, and keeps working when the free API runs out.</p>
+                <ul class="tag-list" aria-label="Methods">
+                  <li class="tag">Vue 3</li><li class="tag">Vite</li><li class="tag">REST API</li><li class="tag">Error states</li>
+                </ul>
+                <button class="case-open" type="button" data-open-case="case-recipe" aria-describedby="card-recipe-title">
+                  Read case study
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+                </button>
+              </div>
+            </article>
+          </li>
+
+          <!-- Card 4: 2048 -->
+          <li data-tags="ui frontend">
+            <article class="case-card" aria-labelledby="card-2048-title">
+              <div class="case-thumb">
+                <img src="./assets/img/2048-thumb.png" alt="" width="800" height="500" loading="lazy" decoding="async">
+              </div>
+              <div class="case-body">
+                <p class="case-meta"><span>UI Design · Python</span><span>CS:2110</span></p>
+                <h3 class="case-title" id="card-2048-title">2048: where it started</h3>
+                <p class="case-summary">My first interface: a team-built desktop version of 2048 with theme and color-scheme options, and a color lesson I only spotted later.</p>
+                <ul class="tag-list" aria-label="Methods">
+                  <li class="tag">Python</li><li class="tag">Tkinter</li><li class="tag">Color scales</li><li class="tag">Team of 3</li>
+                </ul>
+                <button class="case-open" type="button" data-open-case="case-2048" aria-describedby="card-2048-title">
+                  Read case study
+                  <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5"/></svg>
+                </button>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- =========================== ABOUT =========================== -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">About &amp; design philosophy</p>
+          <h2 class="section-title" id="about-title">Psychology tells me where the friction is. Code lets me remove it.</h2>
+          <p class="about-lead">Most interface problems come down to people. Working memory is small, attention runs out, and users read less than designers expect.</p>
+          <p>My Informatics coursework in human-computer interaction taught me how to prototype, test, and build. My Psychology minor taught me why people succeed or struggle with what I build. I use both to cut cognitive load: fewer choices at once, clearer hierarchy, and visual cues the eye picks up before the user has to think.</p>
+          <p>Because I also write the frontend, the decisions I make in a wireframe survive into the shipped product, including the accessibility details that often get lost at handoff.</p>
+          <p class="coursework"><strong>Relevant coursework:</strong> Human Factors (ISE:3400), CS:4500 (color-coding study), CS:3910 (Recipe Finder), CS:2110 (2048), and my Psychology minor.</p>
+        </div>
+
+        <ol class="principles reveal" aria-label="Design principles">
+          <li>
+            <h3>Spend attention like it’s scarce</h3>
+            <p>Every extra color, option, or line of copy uses up some of the user’s working memory. I start by cutting, then add back only what earns its place (Miller; Sweller’s cognitive load theory).</p>
+          </li>
+          <li>
+            <h3>Make the important thing pre-attentive</h3>
+            <p>Color, position, and contrast get noticed before reading begins. I save those cues for the one thing a user needs to find, and I never rely on color alone (Treisman’s feature integration theory).</p>
+          </li>
+          <li>
+            <h3>Be honest about uncertainty</h3>
+            <p>If the data is weak, the interface should say so in plain words instead of hiding it behind confident-looking numbers.</p>
+          </li>
+          <li>
+            <h3>Measure instead of assuming</h3>
+            <p>I test with real tasks and standard tools like SUS, NASA-TLX, error rates, and time on task, then let those results overrule my own taste.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- =========================== SKILLS =========================== -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills &amp; tools</p>
+          <h2 class="section-title" id="skills-title">How I work</h2>
+        </div>
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <h3>Design &amp; Research</h3>
+            <ul>
+              <li>UX Research<span>Study design, task-based testing, synthesis</span></li>
+              <li>Usability Testing<span>SUS, NASA-TLX, accuracy &amp; error analysis</span></li>
+              <li>Human Factors<span>Cognitive load, attention, perception</span></li>
+              <li>Wireframing &amp; Prototyping<span>Low-fi to coded, testable prototypes</span></li>
+              <li>Accessibility<span>WCAG 2.1 AA, keyboard &amp; screen reader</span></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Frontend &amp; Prototyping</h3>
+            <ul>
+              <li>HTML &amp; CSS<span>Semantic markup, responsive layout, Tailwind</span></li>
+              <li>JavaScript<span>Vanilla JS, TypeScript</span></li>
+              <li>React<span>Component-driven dashboards</span></li>
+              <li>Vue.js<span>Vue 3 with Vite</span></li>
+              <li>Python<span>Data pipelines, Tkinter, FastAPI</span></li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Tools</h3>
+            <ul>
+              <li>Adobe Photoshop</li>
+              <li>Adobe Illustrator</li>
+              <li>Adobe InDesign</li>
+              <li>Git &amp; GitHub</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- =========================== CONTACT =========================== -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title" id="contact-title">Hiring for UX, UI, or product design?</h2>
+            <p class="section-lede">I’m open to internships now and full-time roles starting in 2027. The fastest way to reach me is email.</p>
+            <p><a class="contact-email" href="mailto:andrew-putt@uiowa.edu">andrew-putt@uiowa.edu</a></p>
+            <div class="email-row">
+              <a class="btn btn-primary" href="mailto:andrew-putt@uiowa.edu">Email me</a>
+              <button class="btn copy-btn" type="button" data-copy-email="andrew-putt@uiowa.edu">
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="5" width="8.5" height="8.5" rx="1.5"/><path d="M10.5 3V2.5A1 1 0 0 0 9.5 1.5h-6a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1H4"/></svg>
+                <span data-copy-label>Copy email</span>
+              </button>
+            </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+          </div>
+          <ul class="social-list" aria-label="Elsewhere">
+            <li>
+              <a href="https://www.linkedin.com/in/YOUR-HANDLE/" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span class="visually-hidden">(opens in a new tab)</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/YOUR-HANDLE" target="_blank" rel="noopener noreferrer">
+                GitHub <span class="visually-hidden">(opens in a new tab)</span>
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 11 11 5M6 5h5v5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="./assets/resume/Andrew-Putt-Resume.pdf" download>
+                Résumé (PDF)
+                <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================== FOOTER =========================== -->
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p><strong>© 2026 Andrew Putt. All rights reserved.</strong></p>
+        <p class="privacy-line">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 1.5 2.5 3.8v3.6c0 3.3 2.3 6 5.5 7.1 3.2-1.1 5.5-3.8 5.5-7.1V3.8z"/><path d="m5.6 8 1.7 1.7 3.2-3.4"/></svg>
+          Privacy-first: This site uses zero cookies, zero analytics, and zero third-party trackers.
+        </p>
+      </div>
+      <div>
+        <p>The source code for this site is public on GitHub so you can see how it’s built. All portfolio case studies, designs, copy, research findings, and visual assets are proprietary and may not be reproduced or reused without written permission. See <code>LICENSE</code> in the repository for details.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       CASE STUDY DIALOGS
+       =================================================================== -->
+
+  <!-- ---------- 1. COLOR STUDY ---------- -->
+  <dialog class="case-dialog" id="case-color-study" aria-labelledby="cs1-title">
+    <div class="dialog-bar">
+      <p class="eyebrow">Case study 01 · UX Research</p>
+      <button class="icon-btn" type="button" data-close-case aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-scroll">
+      <header class="cs-header">
+        <h2 class="cs-title" id="cs1-title" tabindex="-1">Where color coding stops helping</h2>
+        <p class="cs-dek">Calendars, to-do apps, and dashboards all use color to sort information. We tested how many category colors a list interface can use before they start getting in the user’s way.</p>
+      </header>
+
+      <dl class="cs-overview">
+        <div><dt>Role</dt><dd>Co-researcher &amp; developer (2-person team)</dd></div>
+        <div><dt>Timeline</dt><dd>One semester · CS:4500</dd></div>
+        <div><dt>Methods</dt><dd>Between-subjects experiment, SUS, NASA-TLX, Ishihara screening</dd></div>
+        <div><dt>Tools</dt><dd>HTML, Tailwind CSS, JavaScript, CSV logging</dd></div>
+        <div class="impact"><dt>Impact</dt><dd>Accuracy followed an inverted U: 93% with 3 colors and 40% with 12, which became a concrete rule I now design by: keep it to 3–7 clearly distinct colors.</dd></div>
+      </dl>
+
+      <section class="cs-section" aria-labelledby="cs1-problem">
+        <h3 id="cs1-problem">The problem</h3>
+        <div>
+          <p>Color coding is supposed to let the visual system filter a list before the user starts reading. For example, someone scanning a schedule for STEM classes can look only for blue blocks. In practice, teams often pick colors for branding or looks, and nobody checks whether the user can still keep track of what each color means.</p>
+          <p>Research on designers’ workflows (Hegemann &amp; Oulasvirta) found that teams rarely have evidence when they first decide what color is <em>for</em>. We wanted to find a usable threshold.</p>
+          <ul class="rq-list">
+            <li><b>RQ1</b>Does adding more category colors steadily improve search accuracy and efficiency?</li>
+            <li><b>RQ2</b>At what point does color stop helping and start adding visual noise?</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs1-process">
+        <h3 id="cs1-process">Research &amp; process</h3>
+        <div>
+          <h4>Grounding in theory</h4>
+          <ul>
+            <li><strong>Feature integration theory (Treisman &amp; Gelade):</strong> color is processed pre-attentively, in parallel, so a distinct hue should pop out of a list.</li>
+            <li><strong>Gestalt similarity vs. proximity:</strong> to group scattered list rows, color has to be strong enough to override the default grouping by row position.</li>
+            <li><strong>Working memory (Miller; Sweller):</strong> every color needs a matching entry in the legend. Past about seven, users can’t hold the mapping in their heads and start looking back at the legend, a <em>split-attention</em> cost.</li>
+          </ul>
+
+          <h4>Building the test instrument</h4>
+          <p>I helped build a custom single-page app with a “Hub” that launched three realistic list tasks: a 16-item <strong>grocery list</strong>, a 12-course <strong>class schedule</strong>, and a 16-item <strong>project to-do list</strong>. Each task could render in four conditions, and the app exported every answer and timestamp to CSV automatically.</p>
+
+          <figure class="cs-figure">
+            <div class="stimuli">
+<div class="stim" role="group" aria-label="None condition, 0 colors"><div class="stim-head"><span>None</span><span>0 colors</span></div><ol>
+<li class="c-mono"><span>Apples</span><span>$3.49</span></li>
+<li class="c-mono"><span>Organic Milk</span><span>$4.29</span></li>
+<li class="c-mono"><span>Sourdough Loaf</span><span>$5.99</span></li>
+<li class="c-mono"><span>Cereal</span><span>$3.99</span></li>
+<li class="c-mono"><span>Dozen Eggs</span><span>$2.79</span></li>
+<li class="c-mono"><span>Carrots (1lb)</span><span>$1.49</span></li>
+<li class="c-mono"><span>Frozen Pizza</span><span>$6.99</span></li>
+<li class="c-mono"><span>Paper Towels</span><span>$8.99</span></li>
+<li class="c-mono"><span>Yogurt</span><span>$1.29</span></li>
+<li class="c-mono"><span>Spinach</span><span>$2.99</span></li>
+</ol></div>
+<div class="stim" role="group" aria-label="Low condition, 3 colors"><div class="stim-head"><span>Low</span><span>3 colors</span></div><ol>
+<li class="c-green"><span>Apples</span><span>$3.49</span></li>
+<li class="c-blue"><span>Organic Milk</span><span>$4.29</span></li>
+<li class="c-green"><span>Sourdough Loaf</span><span>$5.99</span></li>
+<li class="c-red"><span>Cereal</span><span>$3.99</span></li>
+<li class="c-blue"><span>Dozen Eggs</span><span>$2.79</span></li>
+<li class="c-green"><span>Carrots (1lb)</span><span>$1.49</span></li>
+<li class="c-blue"><span>Frozen Pizza</span><span>$6.99</span></li>
+<li class="c-red"><span>Paper Towels</span><span>$8.99</span></li>
+<li class="c-blue"><span>Yogurt</span><span>$1.29</span></li>
+<li class="c-green"><span>Spinach</span><span>$2.99</span></li>
+</ol></div>
+<div class="stim" role="group" aria-label="Medium condition, 7 colors"><div class="stim-head"><span>Medium</span><span>7 colors</span></div><ol>
+<li class="c-blue"><span>Apples</span><span>$3.49</span></li>
+<li class="c-green"><span>Organic Milk</span><span>$4.29</span></li>
+<li class="c-amber"><span>Sourdough Loaf</span><span>$5.99</span></li>
+<li class="c-amber"><span>Cereal</span><span>$3.99</span></li>
+<li class="c-green"><span>Dozen Eggs</span><span>$2.79</span></li>
+<li class="c-blue"><span>Carrots (1lb)</span><span>$1.49</span></li>
+<li class="c-violet"><span>Frozen Pizza</span><span>$6.99</span></li>
+<li class="c-orange"><span>Paper Towels</span><span>$8.99</span></li>
+<li class="c-green"><span>Yogurt</span><span>$1.29</span></li>
+<li class="c-blue"><span>Spinach</span><span>$2.99</span></li>
+</ol></div>
+<div class="stim" role="group" aria-label="High condition, 12 colors"><div class="stim-head"><span>High</span><span>12 colors</span></div><ol>
+<li class="c-blue"><span>Apples</span><span>$3.49</span></li>
+<li class="c-green"><span>Organic Milk</span><span>$4.29</span></li>
+<li class="c-amber"><span>Sourdough Loaf</span><span>$5.99</span></li>
+<li class="c-violet"><span>Cereal</span><span>$3.99</span></li>
+<li class="c-green"><span>Dozen Eggs</span><span>$2.79</span></li>
+<li class="c-blue"><span>Carrots (1lb)</span><span>$1.49</span></li>
+<li class="c-rose"><span>Frozen Pizza</span><span>$6.99</span></li>
+<li class="c-orange"><span>Paper Towels</span><span>$8.99</span></li>
+<li class="c-green"><span>Yogurt</span><span>$1.29</span></li>
+<li class="c-blue"><span>Spinach</span><span>$2.99</span></li>
+</ol></div>
+
+            </div>
+            <figcaption>Figure 1. The grocery task in all four conditions, rebuilt from the study’s source data (first 10 of 16 items). In the 12-color condition, we deliberately included close hues (blue, sky, cyan) to test how well people could tell them apart.</figcaption>
+          </figure>
+
+          <h4>Study design</h4>
+          <ul>
+            <li><strong>Between-subjects:</strong> each participant saw only one color condition across all three tasks, which avoided learning and carryover effects.</li>
+            <li><strong>Screening:</strong> a digital Ishihara test for color-vision deficiency before any task.</li>
+            <li><strong>Measures:</strong> a 5-question quiz per task (15 total) whose questions required using the grouping, such as “How many STEM courses are listed?”; the System Usability Scale; and an unweighted NASA-TLX.</li>
+            <li><strong>Sessions:</strong> about 30 minutes, in person or over screen share, ending with an open-ended debrief.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs1-solution">
+        <h3 id="cs1-solution">Findings</h3>
+        <div>
+          <p>Performance rose from no color to 3 colors, held steady at 7, and fell sharply at 12.</p>
+
+          <div class="figure-row two">
+            <figure class="cs-figure chart">
+              <p class="chart-title" id="chart-acc">Quiz accuracy by condition</p>
+              <p class="chart-sub">Higher is better · n = 2 per condition</p>
+              <ul class="bars" aria-labelledby="chart-acc">
+                <li><span>None</span><span class="bar-track"><span class="bar-fill w-73"></span></span><span class="val">73%</span></li>
+                <li><span>3 colors</span><span class="bar-track"><span class="bar-fill is-best w-93"></span></span><span class="val">93%</span></li>
+                <li><span>7 colors</span><span class="bar-track"><span class="bar-fill w-90"></span></span><span class="val">90%</span></li>
+                <li><span>12 colors</span><span class="bar-track"><span class="bar-fill w-40"></span></span><span class="val">40%</span></li>
+              </ul>
+            </figure>
+            <figure class="cs-figure chart">
+              <p class="chart-title" id="chart-sus">System Usability Scale</p>
+              <p class="chart-sub">0–100 · 68 is roughly average</p>
+              <ul class="bars" aria-labelledby="chart-sus">
+                <li><span>None</span><span class="bar-track"><span class="bar-fill w-52"></span></span><span class="val">52.5</span></li>
+                <li><span>3 colors</span><span class="bar-track"><span class="bar-fill is-best w-87"></span></span><span class="val">87.5</span></li>
+                <li><span>7 colors</span><span class="bar-track"><span class="bar-fill w-82"></span></span><span class="val">82.5</span></li>
+                <li><span>12 colors</span><span class="bar-track"><span class="bar-fill w-27"></span></span><span class="val">27.5</span></li>
+              </ul>
+            </figure>
+          </div>
+
+          <div class="metric-grid" role="list">
+            <div class="metric" role="listitem"><b>20 / 100</b><span>Mental demand, 3 &amp; 7 colors</span></div>
+            <div class="metric" role="listitem"><b>85 / 100</b><span>Mental demand, 12 colors</span></div>
+            <div class="metric" role="listitem"><b>95 / 100</b><span>Frustration, 12 colors</span></div>
+            <div class="metric" role="listitem"><b>~4×</b><span>Effort, 12 vs. 3 colors</span></div>
+          </div>
+
+          <h4>Why 12 colors failed</h4>
+          <ul>
+            <li><strong>Legend dependence.</strong> Twelve mappings is more than working memory can hold, so participants kept looking back and forth between the list and the legend.</li>
+            <li><strong>Discriminability.</strong> Similar hues caused selection errors. In the grocery task, people picked a Frozen item (cyan) when they were looking for Dairy (blue).</li>
+            <li><strong>Even no color beat too much.</strong> The monochrome group had to read line by line and struggled with counting questions, but they still did better than the 12-color group.</li>
+          </ul>
+          <p class="pullquote">Accessibility and efficiency turned out to be the same problem. If people with typical color vision can’t tell 12 hues apart, people with low vision or on a cheap screen definitely can’t.</p>
+
+          <h4>Design guidelines I took from it</h4>
+          <ul>
+            <li>Use 3–7 category colors, and make sure each one is clearly distinct from the rest.</li>
+            <li>Group into meaningful categories first, then assign colors. More categories doesn’t mean better understanding.</li>
+            <li>Past about seven categories, add a second cue such as an icon, label, or position instead of another hue.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs1-outcome">
+        <h3 id="cs1-outcome">Outcome &amp; reflection</h3>
+        <div>
+          <p>The study gave me a rule I use on every project. This portfolio, for example, uses a single accent color. It also taught me to be careful about what a small sample can support.</p>
+          <h4>Limitations I’d fix</h4>
+          <ul>
+            <li>With 8 participants (2 per condition), this is a pilot. A real test needs about 20 per condition and an ANOVA.</li>
+            <li>The lists were static. Scrolling, live data, and interruptions are part of real app use.</li>
+            <li>All participants were undergraduates. Older users may hit overload at a lower color count.</li>
+          </ul>
+          <h4>What I’d test next</h4>
+          <ul>
+            <li><strong>Time on task:</strong> we logged timestamps but reported only accuracy. Speed would show the efficiency side of RQ1.</li>
+            <li><strong>Redundant coding:</strong> does adding icons let 12 categories work as well as 7 colors?</li>
+            <li><strong>Participants with color-vision deficiency,</strong> plus palettes checked against CVD simulations.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="cs-pager" aria-label="More case studies">
+        <button class="btn btn-ghost" type="button" data-case-step="-1">← Previous: 2048</button>
+        <button class="btn" type="button" data-case-step="1">Next: Dialed →</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- ---------- 2. DIALED ---------- -->
+  <dialog class="case-dialog" id="case-dialed" aria-labelledby="cs2-title">
+    <div class="dialog-bar">
+      <p class="eyebrow">Case study 02 · Data Visualization &amp; IA</p>
+      <button class="icon-btn" type="button" data-close-case aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-scroll">
+      <header class="cs-header">
+        <h2 class="cs-title" id="cs2-title" tabindex="-1">Dialed: making probability readable</h2>
+        <p class="cs-dek">A sports forecasting dashboard that I started with a class group and kept developing on my own. The hard part wasn’t the model. It was showing uncertain numbers in a way people won’t over-trust.</p>
+      </header>
+
+      <dl class="cs-overview">
+        <div><dt>Role</dt><dd>Class group kickoff, then solo: product design, frontend, modeling</dd></div>
+        <div><dt>Timeline</dt><dd>2026 · ongoing</dd></div>
+        <div><dt>Platform</dt><dd>Local web app (laptop), single SQLite file</dd></div>
+        <div><dt>Tools</dt><dd>React 19, TypeScript, Tailwind 4, FastAPI, Python, scikit-learn, XGBoost</dd></div>
+        <div class="impact"><dt>Impact</dt><dd>Turned hundreds of daily odds lines into one ranked list, explained each pick in plain English, and designed the UI to say clearly where the model trails the market.</dd></div>
+      </dl>
+
+      <section class="cs-section" aria-labelledby="cs2-problem">
+        <h3 id="cs2-problem">The problem</h3>
+        <div>
+          <p>A sportsbook price is really a claim about probability, but it isn’t written as one. To compare it with a model, a person has to convert American odds, remove the bookmaker’s margin, and compare two percentages, across dozens of games and hundreds of player props every day.</p>
+          <ul>
+            <li><strong>Cognitive bottleneck:</strong> the comparison takes mental math most people can’t do quickly, so they go with gut feel.</li>
+            <li><strong>Overload:</strong> a full slate is far more rows than anyone can scan.</li>
+            <li><strong>False confidence:</strong> a number shown to two decimal places looks precise even when the model behind it is weak.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs2-process">
+        <h3 id="cs2-process">Research &amp; process</h3>
+        <div>
+          <h4>Information architecture: one view per question</h4>
+          <div class="table-scroll">
+            <table class="data-table">
+              <caption class="visually-hidden">Dashboard views and the user question each one answers</caption>
+              <thead><tr><th scope="col">View</th><th scope="col">The question it answers</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Picks</strong></td><td>What’s worth looking at today? Every priced bet, sorted by one metric: expected profit per $1.</td></tr>
+                <tr><td><strong>Daily Locks</strong></td><td>Just give me one decision. Three pre-built options at different risk levels.</td></tr>
+                <tr><td><strong>Model</strong></td><td>Should I trust any of this? Calibration charts and held-out scores.</td></tr>
+                <tr><td><strong>About</strong></td><td>How does it work, and what are its limits?</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h4>Decisions grounded in human factors</h4>
+          <ul>
+            <li><strong>A single sort key.</strong> Ranking everything by one comparable number means users compare positions instead of calculating.</li>
+            <li><strong>Fewer irrelevant options.</strong> The app shows only the two sportsbooks I can actually use and only “over” props, which removes options nobody would act on (Hick’s law).</li>
+            <li><strong>Progressive disclosure.</strong> Each row is one line. Clicking it opens a drawer with a plain-English explanation and a chart of the player’s last 10 games against the line.</li>
+            <li><strong>Stable recommendations.</strong> Daily Locks are saved once they’re generated, so they don’t change after the user has looked at them. Results that shift on refresh erode trust.</li>
+            <li><strong>Calibrate before comparing.</strong> Raw model outputs aren’t reliable probabilities, so each model is calibrated on later data. That way “60%” really means about 60%.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs2-solution">
+        <h3 id="cs2-solution">The solution</h3>
+        <div>
+          <h4>The “Why this pick” card</h4>
+          <p>Every recommendation comes with reasons for and against it. Each line uses a <strong>shape and a color</strong> (▲ supports, ▼ works against, • context), so it still reads without color. That idea came straight from the color study.</p>
+          <figure class="cs-figure">
+            <div class="why-mock" role="img" aria-label="Illustration of the explanation card: a header reading Why this is a good pick, then three lines marked with an up-triangle for a supporting reason, a down-triangle for a reason against, and a dot for context.">
+              <header><span>Why this is a good pick</span><span>Over 24.5 pts</span></header>
+              <ul aria-hidden="true">
+                <li><span class="mk mk-for">▲</span><span>Model gives 58% vs. 52% implied by the price</span></li>
+                <li><span class="mk mk-for">▲</span><span>Cleared this line in 7 of the last 10 games</span></li>
+                <li><span class="mk mk-against">▼</span><span>Opponent allows the fewest points to this position</span></li>
+                <li><span class="mk mk-info">•</span><span>Back-to-back game; minutes may be limited</span></li>
+              </ul>
+            </div>
+            <figcaption>Figure 1. A simplified illustration of the explanation card with example values. The title changes to “Edge breakdown” when the expected value isn’t positive, so the card never oversells.</figcaption>
+          </figure>
+
+          <div class="figure-row two">
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/dialed-picks.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Picks view, a dense table of today's games and player props sorted by edge, best first.">
+                <div><strong>Picks view</strong>Add <code>assets/img/dialed-picks.png</code></div>
+              </div>
+              <figcaption>Picks: every priced bet, best edge first.</figcaption>
+            </figure>
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/dialed-drawer.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: a prop's detail drawer showing the Why this pick card and a bar chart of the player's last ten games against the betting line.">
+                <div><strong>Detail drawer</strong>Add <code>assets/img/dialed-drawer.png</code></div>
+              </div>
+              <figcaption>Drawer: explanation plus last-10-games chart against the line.</figcaption>
+            </figure>
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/dialed-locks.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Daily Locks view with three parlay slips at increasing payout targets.">
+                <div><strong>Daily Locks</strong>Add <code>assets/img/dialed-locks.png</code></div>
+              </div>
+              <figcaption>Daily Locks: three slips aimed at roughly +100, +200, and +400 to +600.</figcaption>
+            </figure>
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/dialed-model.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Model view with calibration charts comparing predicted probability with observed frequency.">
+                <div><strong>Model view</strong>Add <code>assets/img/dialed-model.png</code></div>
+              </div>
+              <figcaption>Model: calibration and held-out scores, so users can judge trust for themselves.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs2-outcome">
+        <h3 id="cs2-outcome">Outcome &amp; reflection</h3>
+        <div>
+          <div class="metric-grid" role="list">
+            <div class="metric" role="listitem"><b>0.585</b><span>NBA log loss on held-out games (coin flip = 0.693)</span></div>
+            <div class="metric" role="listitem"><b>0.623</b><span>NFL log loss (closing market = 0.610)</span></div>
+            <div class="metric" role="listitem"><b>~450</b><span>Automated tests: odds math, leakage guards, API</span></div>
+          </div>
+          <p>The NBA model clearly beats chance. The NFL model trails the closing market. Instead of hiding that, the interface presents NFL edges as hypotheses, not findings. Most of my design time went into getting that kind of honesty right.</p>
+          <p>I judge the models on log loss, Brier score, and closing line value rather than win rate, because win rate rewards picking favorites and says nothing about whether a price is wrong. For a user, that means “how often was it right?” is the wrong question, and the interface is built around a better one.</p>
+          <h4>What I’d test next</h4>
+          <ul>
+            <li><strong>Comprehension test:</strong> can users explain what “58% vs. 52% implied” means after using the card? I’d compare the plain-English card with a numbers-only version.</li>
+            <li><strong>Frequency framing:</strong> does “about 6 in 10” lead to better-calibrated confidence than “58%”? (Gigerenzer’s work suggests it might.)</li>
+            <li><strong>Calibration chart literacy:</strong> do people outside data science actually read the Model view, or does it need a one-sentence summary?</li>
+          </ul>
+          <p class="coursework">Personal research project, not betting advice. The probabilities are estimates and can be wrong.</p>
+        </div>
+      </section>
+
+      <nav class="cs-pager" aria-label="More case studies">
+        <button class="btn btn-ghost" type="button" data-case-step="-1">← Previous: Color study</button>
+        <button class="btn" type="button" data-case-step="1">Next: Recipe Finder →</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- ---------- 3. RECIPE FINDER ---------- -->
+  <dialog class="case-dialog" id="case-recipe" aria-labelledby="cs3-title">
+    <div class="dialog-bar">
+      <p class="eyebrow">Case study 03 · Frontend &amp; UI</p>
+      <button class="icon-btn" type="button" data-close-case aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-scroll">
+      <header class="cs-header">
+        <h2 class="cs-title" id="cs3-title" tabindex="-1">Recipe Finder: browse by sight</h2>
+        <p class="cs-dek">Most people decide what to cook by looking at food, not by reading about it. This Vue app shows photos first, and keeps working when the free recipe API runs out of requests.</p>
+      </header>
+
+      <dl class="cs-overview">
+        <div><dt>Role</dt><dd>Frontend design &amp; development</dd></div>
+        <div><dt>Timeline</dt><dd>Spring 2026 · CS:3910</dd></div>
+        <div><dt>Platform</dt><dd>Responsive web app</dd></div>
+        <div><dt>Tools</dt><dd>Vue 3, Vite, JavaScript, CSS, Spoonacular API</dd></div>
+        <div class="impact"><dt>Impact</dt><dd>A one-field search with a photo grid and detail modal, plus a fallback so an exhausted API quota shows a clear message instead of a blank page.</dd></div>
+      </dl>
+
+      <section class="cs-section" aria-labelledby="cs3-problem">
+        <h3 id="cs3-problem">The problem</h3>
+        <div>
+          <ul>
+            <li><strong>Reading-heavy recipe sites.</strong> People have to get through ads and long intros before they can tell whether a dish is what they want.</li>
+            <li><strong>Choosing is visual.</strong> People recognize pictures faster than text (the picture superiority effect), but many search results lead with titles.</li>
+            <li><strong>A fragile dependency.</strong> The free API tier has a daily request limit. Once it’s used up, a basic app just shows an empty page.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs3-process">
+        <h3 id="cs3-process">Research &amp; process</h3>
+        <div>
+          <ul>
+            <li><strong>No empty first screen.</strong> Popular recipes load right away, so the first thing people see is something they can choose.</li>
+            <li><strong>One input, two ways to search.</strong> A single search field that submits on Enter or with a button, matching both keyboard and mouse habits.</li>
+            <li><strong>Visible mode state.</strong> The seasonal filter is a toggle whose label changes (“Filter by Season” → “Season Mode: ON”), so users can always see that a filter is on.</li>
+            <li><strong>Keep context.</strong> Details open in a modal over the grid, so closing it puts the user back exactly where they were.</li>
+            <li><strong>Plan for failure.</strong> When the API returns “quota reached,” the app shows a clearly labeled sample recipe instead of failing silently.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs3-solution">
+        <h3 id="cs3-solution">The solution</h3>
+        <div>
+          <div class="figure-row two">
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/recipe-grid.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the hero search bar with a seasonal filter toggle above a three-column grid of recipe photo cards.">
+                <div><strong>Search &amp; photo grid</strong>Add <code>assets/img/recipe-grid.png</code></div>
+              </div>
+              <figcaption>Hero search with the seasonal toggle, over a grid of photo cards.</figcaption>
+            </figure>
+            <figure class="cs-figure">
+              <!-- REPLACE: <img src="./assets/img/recipe-modal.png" alt="…" width="1600" height="1000" loading="lazy"> -->
+              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: a recipe detail modal showing the dish photo, ready-in time, servings, and summary.">
+                <div><strong>Detail modal</strong>Add <code>assets/img/recipe-modal.png</code></div>
+              </div>
+              <figcaption>Detail modal: photo, time, servings, and summary, with the grid still behind it.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs3-outcome">
+        <h3 id="cs3-outcome">Outcome &amp; reflection</h3>
+        <div>
+          <p>The core flow works: search, scan, open, decide, in a few clicks. Looking back at it with what I know now, here is my honest audit:</p>
+          <ul>
+            <li><strong>Accessibility gaps.</strong> The modal needs focus management, Esc to close, and alt text on its image. The recipe cards should be buttons, not clickable divs, so keyboard users can reach them.</li>
+            <li><strong>Errors went to the console, not the user.</strong> A visible, plain-language message and a retry option would make failures clearer.</li>
+            <li><strong>The seasonal filter was a prototype.</strong> It works, but its ingredient list is too small to be useful yet.</li>
+            <li><strong>Security.</strong> The API key ships in the client bundle. Next time I’d put it behind a small serverless proxy.</li>
+          </ul>
+          <h4>What I’d test next</h4>
+          <ul>
+            <li>Time to choose a recipe, photo grid vs. a title list, with five or more participants.</li>
+            <li>Whether users understand what “Season Mode” actually does without explanation.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="cs-pager" aria-label="More case studies">
+        <button class="btn btn-ghost" type="button" data-case-step="-1">← Previous: Dialed</button>
+        <button class="btn" type="button" data-case-step="1">Next: 2048 →</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <!-- ---------- 4. 2048 ---------- -->
+  <dialog class="case-dialog" id="case-2048" aria-labelledby="cs4-title">
+    <div class="dialog-bar">
+      <p class="eyebrow">Case study 04 · UI Design</p>
+      <button class="icon-btn" type="button" data-close-case aria-label="Close case study">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="dialog-scroll">
+      <header class="cs-header">
+        <h2 class="cs-title" id="cs4-title" tabindex="-1">2048: where it started</h2>
+        <p class="cs-dek">My first real interface: a desktop version of the 2048 puzzle game built by a team of three. It’s small, but it’s where I first saw that color choices affect whether people can read an interface.</p>
+      </header>
+
+      <dl class="cs-overview">
+        <div><dt>Role</dt><dd>Developer on a 3-person team</dd></div>
+        <div><dt>Timeline</dt><dd>One semester · CS:2110</dd></div>
+        <div><dt>Platform</dt><dd>Desktop app</dd></div>
+        <div><dt>Tools</dt><dd>Python, Tkinter, JSON, Git</dd></div>
+        <div class="impact"><dt>Impact</dt><dd>A playable, customizable game with 3 board themes and 5 tile color schemes, and my first hands-on lesson in how color affects readability.</dd></div>
+      </dl>
+
+      <section class="cs-section" aria-labelledby="cs4-problem">
+        <h3 id="cs4-problem">The problem</h3>
+        <div>
+          <p>In 2048, players combine sliding tiles until one reaches 2048. Every move depends on spotting matching values, so the board has to show <strong>which tiles are equal</strong> and <strong>which are bigger</strong> at a glance, and do it in a way players enjoyed enough to personalize.</p>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs4-process">
+        <h3 id="cs4-process">Research &amp; process</h3>
+        <div>
+          <ul>
+            <li><strong>Lightness ramps for magnitude.</strong> Each of the five schemes (Orange, Blue, Green, Purple, Red) goes from light to dark as values double, so bigger tiles look heavier. That’s a sequential scale for ordered data.</li>
+            <li><strong>Separate board and tile choices.</strong> Board backgrounds (Default, Slightly Dark, Dark) and tile schemes can be set independently on the start screen.</li>
+            <li><strong>A sense of ownership.</strong> Players enter a name and their score is saved to a local file.</li>
+            <li><strong>Fits any screen.</strong> The window sizes itself to the display and opens centered. Arrow keys play, and two clear buttons handle Main Menu and New Game.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs4-solution">
+        <h3 id="cs4-solution">The solution</h3>
+        <div>
+          <figure class="cs-figure">
+            <img src="./assets/img/2048-start.png" alt="The 2048 start screen: a Welcome to 2048 heading, buttons to choose a board theme and a number color scheme, first and last name fields, and a Start Game button." width="1373" height="596" loading="lazy" decoding="async">
+            <figcaption>Start screen: theme and color-scheme choices, plus player name.</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <img src="./assets/img/2048-game.png" alt="A game in progress using the Green scheme: a 4 by 4 grid with tiles 2, 4, and 8 in progressively darker greens, the player name and score of 52 in a header, and Main Menu and New Game buttons." width="1370" height="1147" loading="lazy" decoding="async">
+            <figcaption>In play, Green scheme: darker green means a higher value.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="cs-section" aria-labelledby="cs4-outcome">
+        <h3 id="cs4-outcome">Outcome &amp; reflection</h3>
+        <div>
+          <p>The game works, and the themes made it feel like the player’s own. Coming back to it after studying human factors, I found a real flaw.</p>
+          <p class="pullquote">Tile numbers are always black. In the darker schemes, high-value tiles end up almost black too, so a 512 tile in Blue is black text on #000611, with a contrast ratio near 1:1.</p>
+          <p>The tiles that matter most were the hardest to read. That’s the gap between a color scheme that looks good and one that works, the same question my color-coding study asked.</p>
+          <h4>What I’d change and test</h4>
+          <ul>
+            <li>Switch the text to white once a tile’s lightness drops below a threshold, and check every scheme against WCAG’s 4.5:1 contrast ratio.</li>
+            <li>Add undo, plus swipe controls for touch screens.</li>
+            <li>Test whether players spot merge opportunities faster with a lightness-only ramp or a ramp that also changes hue.</li>
+          </ul>
+        </div>
+      </section>
+
+      <nav class="cs-pager" aria-label="More case studies">
+        <button class="btn btn-ghost" type="button" data-case-step="-1">← Previous: Recipe Finder</button>
+        <button class="btn" type="button" data-case-step="1">Next: Color study →</button>
+      </nav>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="wrap">Case studies open in an overlay that needs JavaScript. Everything else on this page works without it.</p>
+  </noscript>
+</body>
+</html>
