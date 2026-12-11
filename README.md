@@ -7,7 +7,6 @@ My UX/UI portfolio. I'm an Informatics (HCI) student with a Psychology minor at 
 Built with plain HTML, CSS, and JavaScript. No frameworks, no build step.
 
 A few things I cared about while building it:
-
 - No analytics, cookies, or trackers. The only thing saved is your light/dark theme choice.
 - No outside requests (system fonts, no CDNs), with a Content Security Policy to lock that down.
 - Keyboard and screen reader friendly, with contrast checked in both themes, and animations turn off if you've set reduced motion.
