@@ -681,3 +681,5 @@ section { padding-block: clamp(4rem, 9vw, 7rem); }
   .site-header, .skip-link, .filter-bar, .cta-row, .theme-toggle { display: none !important; }
   body { background: #fff; color: #000; }
 }
+
+.cs-figure img.shot-portrait { max-width: 32rem; margin-inline: auto; }

@@ -138,28 +138,8 @@
           <!-- Card 2: Dialed -->
           <li data-tags="ui dataviz frontend">
             <article class="case-card" aria-labelledby="card-dialed-title">
-              <div class="case-thumb" aria-hidden="true">
-                <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
-                  <rect class="t-surface" x="24" y="22" width="272" height="156" rx="8"/>
-                  <rect class="t-line" x="24" y="46" width="272" height="1"/>
-                  <rect class="t-ink3" x="36" y="31" width="44" height="6" rx="3"/>
-                  <rect class="t-ink3" x="88" y="31" width="34" height="6" rx="3"/>
-                  <rect class="t-ink3" x="130" y="31" width="30" height="6" rx="3"/>
-                  <g class="t-ink3">
-                    <rect x="36" y="60" width="110" height="7" rx="3"/><rect x="36" y="80" width="94" height="7" rx="3"/>
-                    <rect x="36" y="100" width="104" height="7" rx="3"/><rect x="36" y="120" width="86" height="7" rx="3"/>
-                    <rect x="36" y="140" width="98" height="7" rx="3"/><rect x="36" y="160" width="80" height="7" rx="3"/>
-                  </g>
-                  <g class="t-accent">
-                    <rect x="150" y="60" width="26" height="7" rx="3"/><rect x="150" y="80" width="20" height="7" rx="3"/>
-                    <rect x="150" y="100" width="15" height="7" rx="3"/>
-                  </g>
-                  <g class="t-ink3"><rect x="150" y="120" width="10" height="7" rx="3"/><rect x="150" y="140" width="7" height="7" rx="3"/><rect x="150" y="160" width="4" height="7" rx="3"/></g>
-                  <rect class="t-line" x="196" y="56" width="1" height="114"/>
-                  <path class="t-stroke-dim" d="M210 160 L282 64" fill="none" stroke-dasharray="3 4"/>
-                  <path class="t-stroke-accent" d="M210 158 C230 150 244 120 256 100 S276 70 282 66" fill="none"/>
-                  <g class="t-accent"><circle cx="222" cy="150" r="3"/><circle cx="240" cy="127" r="3"/><circle cx="256" cy="101" r="3"/><circle cx="272" cy="78" r="3"/></g>
-                </svg>
+              <div class="case-thumb">
+                <img src="./assets/img/dialed-thumb.png" alt="" width="800" height="500" loading="lazy" decoding="async">
               </div>
               <div class="case-body">
                 <p class="case-meta"><span>Data Viz · IA</span><span>Class → Solo</span></p>
@@ -179,19 +159,8 @@
           <!-- Card 3: Recipe finder -->
           <li data-tags="ui frontend">
             <article class="case-card" aria-labelledby="card-recipe-title">
-              <div class="case-thumb" aria-hidden="true">
-                <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid meet">
-                  <rect class="t-surface" x="24" y="18" width="272" height="164" rx="8"/>
-                  <rect class="t-ink" x="94" y="32" width="132" height="10" rx="5"/>
-                  <rect class="t-bg" x="64" y="52" width="150" height="18" rx="9"/>
-                  <rect class="t-line-fill" x="64" y="52" width="150" height="18" rx="9" fill-opacity="0"/>
-                  <rect class="t-accent" x="220" y="52" width="36" height="18" rx="9"/>
-                  <g>
-                    <rect class="t-ink3" x="40" y="84" width="72" height="54" rx="5"/><rect class="t-ink3" x="124" y="84" width="72" height="54" rx="5"/><rect class="t-ink3" x="208" y="84" width="72" height="54" rx="5"/>
-                    <rect class="t-ink" x="40" y="144" width="56" height="6" rx="3"/><rect class="t-ink" x="124" y="144" width="48" height="6" rx="3"/><rect class="t-ink" x="208" y="144" width="60" height="6" rx="3"/>
-                    <rect class="t-line" x="40" y="158" width="40" height="5" rx="2.5"/><rect class="t-line" x="124" y="158" width="46" height="5" rx="2.5"/><rect class="t-line" x="208" y="158" width="36" height="5" rx="2.5"/>
-                  </g>
-                </svg>
+              <div class="case-thumb">
+                <img src="./assets/img/recipe-thumb.jpg" alt="" width="800" height="500" loading="lazy" decoding="async">
               </div>
               <div class="case-body">
                 <p class="case-meta"><span>Frontend · UI</span><span>CS:3910</span></p>
@@ -631,51 +600,22 @@
       <section class="cs-section" aria-labelledby="cs2-solution">
         <h3 id="cs2-solution">The solution</h3>
         <div>
-          <h4>The “Why this pick” card</h4>
-          <p>Every recommendation comes with reasons for and against it. Each line uses a <strong>shape and a color</strong> (▲ supports, ▼ works against, • context), so it still reads without color. That idea came straight from the color study.</p>
           <figure class="cs-figure">
-            <div class="why-mock" role="img" aria-label="Illustration of the explanation card: a header reading Why this is a good pick, then three lines marked with an up-triangle for a supporting reason, a down-triangle for a reason against, and a dot for context.">
-              <header><span>Why this is a good pick</span><span>Over 24.5 pts</span></header>
-              <ul aria-hidden="true">
-                <li><span class="mk mk-for">▲</span><span>Model gives 58% vs. 52% implied by the price</span></li>
-                <li><span class="mk mk-for">▲</span><span>Cleared this line in 7 of the last 10 games</span></li>
-                <li><span class="mk mk-against">▼</span><span>Opponent allows the fewest points to this position</span></li>
-                <li><span class="mk mk-info">•</span><span>Back-to-back game; minutes may be limited</span></li>
-              </ul>
-            </div>
-            <figcaption>Figure 1. A simplified illustration of the explanation card with example values. The title changes to “Edge breakdown” when the expected value isn’t positive, so the card never oversells.</figcaption>
+            <img src="./assets/img/dialed-picks.png" alt="The Dialed Picks page: a summary row showing 5 games on the slate, 252 bets priced across DraftKings and FanDuel, 10 with positive edge, and a best edge of +8.4%. Below it, three cards for the biggest edges, each with the matchup, the bet, the edge per dollar in large green text, the odds, and a bar showing the model's win chance." width="1600" height="892" loading="lazy" decoding="async">
+            <figcaption>Picks: one summary row, the three biggest edges, then every priced bet with filters for sport, bet type, and minimum edge.</figcaption>
           </figure>
 
-          <div class="figure-row two">
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/dialed-picks.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Picks view, a dense table of today's games and player props sorted by edge, best first.">
-                <div><strong>Picks view</strong>Add <code>assets/img/dialed-picks.png</code></div>
-              </div>
-              <figcaption>Picks: every priced bet, best edge first.</figcaption>
-            </figure>
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/dialed-drawer.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: a prop's detail drawer showing the Why this pick card and a bar chart of the player's last ten games against the betting line.">
-                <div><strong>Detail drawer</strong>Add <code>assets/img/dialed-drawer.png</code></div>
-              </div>
-              <figcaption>Drawer: explanation plus last-10-games chart against the line.</figcaption>
-            </figure>
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/dialed-locks.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Daily Locks view with three parlay slips at increasing payout targets.">
-                <div><strong>Daily Locks</strong>Add <code>assets/img/dialed-locks.png</code></div>
-              </div>
-              <figcaption>Daily Locks: three slips aimed at roughly +100, +200, and +400 to +600.</figcaption>
-            </figure>
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/dialed-model.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the Model view with calibration charts comparing predicted probability with observed frequency.">
-                <div><strong>Model view</strong>Add <code>assets/img/dialed-model.png</code></div>
-              </div>
-              <figcaption>Model: calibration and held-out scores, so users can judge trust for themselves.</figcaption>
-            </figure>
-          </div>
+          <h4>The “Why this is a good pick” card</h4>
+          <p>Click any bet and a drawer explains it. Each reason gets a <strong>shape and a color</strong> (▲ supports the pick, ▼ works against it, • is context), so it still reads without color. That idea came straight from the color study. Warnings, like one outlier game inflating an average, get their own line at the bottom.</p>
+          <figure class="cs-figure">
+            <img class="shot-portrait" src="./assets/img/dialed-drawer.png" alt="A detail drawer for an NBA rebounds prop. The explanation card opens with a one-sentence summary of the model's projection versus the betting line, then groups reasons under Model vs. market, Recent hit rate and trend, and Role, volume and context, each marked with an up triangle, down triangle, or dot. A yellow warning notes that one outlier game inflates the recent average. Below is a bar chart of the player's last 10 games against a dashed line at 6.5, with games over the line in green and under it in red." width="1000" height="1220" loading="lazy" decoding="async">
+            <figcaption>The drawer: reasons grouped by type, a warning for anything that could mislead, and the last 10 games charted against the line.</figcaption>
+          </figure>
+
+          <figure class="cs-figure">
+            <img src="./assets/img/dialed-model.png" alt="The Model page, titled How far to trust it. Panels for NFL and NBA compare the model's log loss with a coin flip and, for NFL, the closing market, flagged with a red tag reading trails the closing line. Each panel has a calibration chart plotting predicted probability against how often the outcome happened." width="1600" height="889" loading="lazy" decoding="async">
+            <figcaption>Model: “How far to trust it.” Each sport shows its score against a coin flip, and the NFL panel is flagged because it trails the closing market.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -683,8 +623,8 @@
         <h3 id="cs2-outcome">Outcome &amp; reflection</h3>
         <div>
           <div class="metric-grid" role="list">
-            <div class="metric" role="listitem"><b>0.585</b><span>NBA log loss on held-out games (coin flip = 0.693)</span></div>
-            <div class="metric" role="listitem"><b>0.623</b><span>NFL log loss (closing market = 0.610)</span></div>
+            <div class="metric" role="listitem"><b>0.588</b><span>NBA log loss on 845 held-out games (coin flip = 0.693)</span></div>
+            <div class="metric" role="listitem"><b>0.625</b><span>NFL log loss (closing market = 0.609)</span></div>
             <div class="metric" role="listitem"><b>~450</b><span>Automated tests: odds math, leakage guards, API</span></div>
           </div>
           <p>The NBA model clearly beats chance. The NFL model trails the closing market. Instead of hiding that, the interface presents NFL edges as hypotheses, not findings. Most of my design time went into getting that kind of honesty right.</p>
@@ -755,22 +695,14 @@
       <section class="cs-section" aria-labelledby="cs3-solution">
         <h3 id="cs3-solution">The solution</h3>
         <div>
-          <div class="figure-row two">
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/recipe-grid.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: the hero search bar with a seasonal filter toggle above a three-column grid of recipe photo cards.">
-                <div><strong>Search &amp; photo grid</strong>Add <code>assets/img/recipe-grid.png</code></div>
-              </div>
-              <figcaption>Hero search with the seasonal toggle, over a grid of photo cards.</figcaption>
-            </figure>
-            <figure class="cs-figure">
-              <!-- REPLACE: <img src="./assets/img/recipe-modal.png" alt="…" width="1600" height="1000" loading="lazy"> -->
-              <div class="shot-placeholder" role="img" aria-label="Screenshot placeholder: a recipe detail modal showing the dish photo, ready-in time, servings, and summary.">
-                <div><strong>Detail modal</strong>Add <code>assets/img/recipe-modal.png</code></div>
-              </div>
-              <figcaption>Detail modal: photo, time, servings, and summary, with the grid still behind it.</figcaption>
-            </figure>
-          </div>
+          <figure class="cs-figure">
+            <img src="./assets/img/recipe-grid.jpg" alt="Recipe Finder's home screen: a food photo banner with the heading Discover Delicious Recipes, a Filter by Season button, a search field, and a Search button, above a grid of recipe cards that each show a large photo and the recipe name." width="1600" height="894" loading="lazy" decoding="async">
+            <figcaption>The first screen is never empty: popular recipes load right away under the search bar and seasonal toggle.</figcaption>
+          </figure>
+          <figure class="cs-figure">
+            <img src="./assets/img/recipe-modal.jpg" alt="A search for vegan with a detail popup open over the dimmed grid, showing a photo of Red Kidney Bean Jambalaya, the time to make it, servings, and a summary paragraph with nutrition highlights." width="1600" height="900" loading="lazy" decoding="async">
+            <figcaption>The detail popup opens over the results, so closing it puts you back where you were.</figcaption>
+          </figure>
         </div>
       </section>
 
